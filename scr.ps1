@@ -34,7 +34,7 @@ $body = @{
 } | ConvertTo-Json
 
 # Ваш уникальный URL с webhook.site
-$webhookUrl = "https://webhook.site/751cbe8d-d759-4a9f-8f15-ec93ec08096b"  # <-- ЗАМЕНИТЕ НА СВОЙ!
+$webhookUrl = "https://webhook.site/bab88bc4-7400-438a-9603-0038b6a27ef7"  # <-- ЗАМЕНИТЕ НА СВОЙ!
 
 # Отправляем данные
 try {
@@ -46,4 +46,5 @@ try {
 }
 
 # Выводим отправленные данные для проверки
+
 Write-Host "`nОтправленные данные:`n$body"
